@@ -13,7 +13,7 @@
  */
 return [
     'app' => [
-        'path' => './assets/app.js',
+        'path' => './assets/main.jsx',
         'entrypoint' => true,
     ],
     '@hotwired/stimulus' => [
